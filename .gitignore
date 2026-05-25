@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Landing page audit — project-specific
+reports/
+*_cache.json
+token_cache*.json
+cache/
+.token_cache/
