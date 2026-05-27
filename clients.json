@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Duroc Machine Tool",
+    "ga4_property_id": "properties/123456789",
+    "google_ads_customer_id": "123-456-7890",
+    "meta_ad_account_ids": ["act_123456789"],
+    "primary_domain": "durocmachinetool.se"
+  }
+]
